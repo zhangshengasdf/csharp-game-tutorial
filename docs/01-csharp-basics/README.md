@@ -706,7 +706,7 @@ if (int.TryParse(input, out int number))
 - 完成了一个小游戏
 - 理解了项目基本结构
 
-**下一章预告**：[第02章：变量、类型、控制流](../02-variables-types/README.md)
+**下一章预告**：[第02章：变量、类型、控制流](../02-syntax/README.md)
 
 我们将学习：
 - C# 的基本数据类型
